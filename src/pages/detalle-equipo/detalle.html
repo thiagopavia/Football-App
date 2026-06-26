@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="/logo.ico">
+    <title>Detalle del Equipo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+    <link rel="stylesheet" href="../../styles.css">
+    <link rel="stylesheet" href="./detalles.css">
+</head>
+<body>
+
+    <header>
+        <a onclick="history.back()">← Volver</a>
+        <h1>DETALLE DEL EQUIPO</h1>
+        <div></div>
+    </header>
+
+    <main style="margin-top: 64px; padding: 20px;">
+        <div id="status-container" class="mensaje-estado hidden">
+            <p id="status-text"></p>
+        </div>
+
+        <div id="detail-content" class="hidden">
+            <section class="heroe-detalle">
+                <div class="contenedor-escudo-grande">
+                    <img id="team-badge" src="" alt="Escudo">
+                </div>
+                <h2 id="team-name">---------</h2>
+                <p id="team-league">---------</p>
+            </section>
+
+            <div class="grilla-detalle">
+                <div class="bloque-info">
+                    <h3>
+                        <span class="material-symbols-outlined">history_edu</span>
+                        FICHA TÉCNICA DEL CLUB
+                    </h3>
+                    <div id="team-description" style="line-height: 1.8; font-size: 14px; color: var(--texto-secundario); text-align: left;">
+                        Cargando información...
+                    </div>
+                </div>
+
+                <div class="bloque-info">
+                    <h3>
+                        <span class="material-symbols-outlined">stadium</span>
+                        INFORMACIÓN DEL ESTADIO
+                    </h3>
+                    <div class="contenedor-foto-estadio">
+                        <img id="stadium-thumb" src="" alt="Estadio">
+                    </div>
+                    <div class="item-tecnico">
+                        <span class="material-symbols-outlined icono">location_on</span>
+                        <span id="stadium-name">Estadio: ---------</span>
+                    </div>
+                    <div class="item-tecnico">
+                        <span class="material-symbols-outlined icono">calendar_today</span>
+                        <span id="team-formed">Fundación: ---------</span>
+                    </div>
+                    <div class="item-tecnico">
+                        <span class="material-symbols-outlined icono">public</span>
+                        <span id="team-website" style="word-break: break-all;">Dirección: ---------</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="./detalle.js"></script>
+</body>
+</html>

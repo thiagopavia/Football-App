@@ -1,0 +1,104 @@
+@import url("../../../styles.css");
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 64px;
+    background-color: #1a1c1e;
+    border-bottom: 1px solid var(--color-borde);
+    z-index: 50;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    padding: 0 24px;
+    box-sizing: border-box;
+}
+
+header h1 {
+    grid-column: 2;
+    text-align: center;
+    margin: 0;
+    font-size: 20px;
+    color: var(--texto-principal);
+    justify-self: center;
+}
+
+header a {
+    grid-column: 1;
+    text-decoration: none;
+    color: var(--texto-principal);
+    font-weight: 600;
+    z-index: 2;
+    cursor: pointer;
+}
+
+.heroe-detalle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.contenedor-escudo-grande {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.contenedor-escudo-grande img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+.heroe-detalle h2 {
+    margin: 10px 0 5px 0;
+    font-size: 2rem;
+}
+
+#team-league {
+    color: var(--texto-secundario);
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+.grilla-detalle {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    max-width: 1000px;
+    margin: 40px auto;
+    align-items: start;
+}
+
+.bloque-info {
+    background: var(--fondo-tarjeta);
+    border: 1px solid var(--color-borde);
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+.contenedor-foto-estadio {
+    margin-bottom: 16px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.contenedor-foto-estadio img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.item-tecnico {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    color: var(--texto-secundario);
+    font-size: 14px;
+}

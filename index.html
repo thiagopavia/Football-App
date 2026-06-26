@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football App</title>
+    <link rel="icon" type="image/x-icon" href="/logo.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <header>
+        <h1>FOOTBALL LEAGUES SEASON 2023</h1>
+    </header>
+
+    <div class="contenedor-app">
+        <aside>
+            <p>Competiciones</p>
+            <button data-league="39" class="league-btn">Premier League</button>
+            <button data-league="140" class="league-btn">La Liga</button>
+            <button data-league="135" class="league-btn">Serie A</button>
+            <button data-league="61" class="league-btn">Ligue 1</button>
+            <button data-league="78" class="league-btn">Bundesliga</button>
+            <button data-league="88" class="league-btn">Eredivisie</button>
+            <button data-league="2" class="league-btn">Champions League</button>
+            <button data-league="9" class="league-btn">Europa League</button>
+            <button data-league="128" class="league-btn">Liga Profesional Arg</button>
+
+            <div style="margin-top: 40px; border-top: 1px solid var(--color-borde); padding-top: 20px;">
+                <a href="/src/pages/favoritos/favoritos.html" class="league-btn" style="color: var(--verde-neon);">
+                     Mis Favoritos
+                </a>
+            </div>
+        </aside>
+
+        <main>
+            <section class="barra-filtros">
+                <input id="search-input" placeholder="Buscar equipo..." type="text">
+                <div class="caja-orden">
+                    <select id="sort-select">
+                        <option value="asc">A-Z</option>
+                        <option value="desc">Z-A</option>
+                    </select>
+                    <button id="random-btn" class="random-btn" title="Equipo Aleatorio">
+                        <span class="material-symbols-outlined">casino</span>
+                    </button>
+                </div>
+            </section>
+
+            <div id="status-container" class="mensaje-estado hidden">
+                <p id="status-text"></p>
+            </div>
+
+            <section id="teams-grid" class="grilla-equipos"></section>
+        </main>
+    </div>
+
+    <script type="module" src="/main.js"></script>
+</body>
+</html>
